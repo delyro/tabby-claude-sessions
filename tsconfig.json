@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "es2019",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "lib": ["es2020", "dom"],
+    "outDir": "dist",
+    "rootDir": "src",
+    "strict": true,
+    "strictPropertyInitialization": false,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "useDefineForClassFields": false,
+    "importHelpers": false,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "tabby-core": ["vendor-typings/tabby-core/index.d.ts"],
+      "tabby-settings": ["vendor-typings/tabby-settings/index.d.ts"],
+      "tabby-terminal": ["vendor-typings/tabby-terminal/index.d.ts"],
+      "tabby-local": ["vendor-typings/tabby-local/index.d.ts"]
+    }
+  },
+  "include": ["src"]
+}

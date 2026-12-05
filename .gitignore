@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+dist/
+vendor-typings/
+*.tgz
+
+# Kept locally only: notes for Claude Code, and the showcase page, mockups and screenshot tooling
+CLAUDE.md
+.claude/
+design/
+.playwright-mcp/
+
+# Secrets, should any ever appear
+.env
+.env.*
+
+# Logs, coverage, OS and editor clutter
+*.log
+coverage/
+.DS_Store
+.vscode/
+.idea/
