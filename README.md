@@ -18,13 +18,21 @@ A sidebar for [Tabby](https://tabby.sh) that lists your [Claude Code](https://cl
 
 ## Screenshots
 
-| Subagents | An agent's run in its own tab |
+| Subagents | Project files |
 | --- | --- |
-| ![Agents section with a running agent unfolded: its task, latest message and current step](docs/images/agents.png) | ![An agent tab showing the task, each tool call with its timing, and the final result](docs/images/agent-tab.png) |
+| <img src="docs/images/agents.png" width="420" alt="Agents section with a running agent unfolded: its task, latest message and current step"> | <img src="docs/images/files.png" width="420" alt="Files section filtered by &quot;webhooks&quot;: the matching files in src/webhooks and test/webhooks, with their folders opened"> |
+| **Plan and MCP servers** | **Outputs and git** |
+| <img src="docs/images/plan-and-mcp.png" width="420" alt="Plan section with two of four tasks done and one in progress, and the MCP servers the session loaded with their call and tool counts"> | <img src="docs/images/outputs-and-git.png" width="420" alt="Outputs as a folder tree with lines added and removed, and the git branch, sync state and last commit"> |
 
-| Starting a session | Files and git |
-| --- | --- |
-| ![The + menu: New session with a list of recent projects, New session in worktree, Continue latest, and the grouping options](docs/images/new-session.png) | ![Outputs as a folder tree with lines added and removed, and the git branch, sync state and last commit](docs/images/outputs-and-git.png) |
+**Starting a session**
+
+<img src="docs/images/new-session.png" width="690" alt="The + menu: New session with a list of recent projects, New session in worktree, Continue latest, and the grouping options">
+
+**An agent's run in its own tab**
+
+![An agent tab showing the task, each tool call with its timing, and the final result](docs/images/agent-tab.png)
+
+**Settings**
 
 ![Settings, Claude sessions page: sidebar position, status tracking, usage, estimated cost, and which details sections to show](docs/images/settings.png)
 
